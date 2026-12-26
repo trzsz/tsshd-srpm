@@ -1,5 +1,5 @@
 Name:           tsshd
-Version:        0.1.11
+Version:        0.1.12
 Release:        1
 Summary:        UDP-based SSH server with seamless roaming and auto-reconnect.
 
@@ -31,6 +31,9 @@ install -m 0755 %{_builddir}/bin/tsshd %{buildroot}%{_bindir}/tsshd
 %{_bindir}/tsshd
 
 %changelog
+* Sat Dec 26 2026 Lonny Wong <lonnywong@qq.com> - 0.1.12-1
+- Update to tsshd v0.1.12
+
 * Sun Nov 29 2026 Lonny Wong <lonnywong@qq.com> - 0.1.11-1
 - Update to tsshd v0.1.11
 
